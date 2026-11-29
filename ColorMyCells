@@ -1,0 +1,21 @@
+Sub ColorMyCells()
+    'Issue: I wanted to visualize the intended TTRPG battlemap's colors for its legend.
+    'Process: Take the current worksheet's RGB list and display the corresponding colors.
+
+    Dim RowIndex, LastRow As Integer
+    
+    On Error Resume Next
+    
+    Application.DisplayAlerts = False
+      LastRow = ActiveSheet.UsedRange.Rows.Count
+      On Error GoTo 0
+    Application.DisplayAlerts = True
+    
+    If LastRow = 0 Then
+        Exit Sub
+    Else
+        For RowIndex = 2 To LastRow
+            Cells(RowIndex, 8).Interior.Color = RGB(Cells(RowIndex, 1), Cells(RowIndex, 2), Cells(RowIndex, 3))
+        Next RowIndex
+    End If
+End Sub
