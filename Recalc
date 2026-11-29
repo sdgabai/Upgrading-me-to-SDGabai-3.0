@@ -1,0 +1,9 @@
+Sub Recalc()
+    'Issue: Some of my complex Excel workbook projects have lagged high-end laptops.
+    'Purpose: Dramatically reduce processing time when I make tiny changes.
+    'Process: Only refresh that which needs refreshing.
+    
+    Application.Calculate
+    MsgBox "hello"
+End Sub
+
