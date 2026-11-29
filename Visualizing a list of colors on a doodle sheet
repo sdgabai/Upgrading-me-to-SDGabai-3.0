@@ -1,0 +1,6 @@
+Private Sub Worksheet_Change(ByVal Target As Range)
+    'Issue: I needed a doodle sheet to see various colors.
+    'Process: I attach this to the doodle sheet.
+    
+    ColorMyCells
+End Sub
