@@ -1,0 +1,6 @@
+Private Sub Workbook_Open()
+    'Issue: Sometimes, I wanted a fallback for calling Recalc.
+    'Purpose: Assign a standardized keystroke calling Recalc.
+        
+    Application.OnKey "{F9}", "Recalc"
+End Sub
